@@ -1,0 +1,19 @@
+{
+  "name": "skateon",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "voice": "node tools/voice.mjs",
+    "glyphs": "node tools/glyphs.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "@fontsource/bowlby-one": "^6.0.0",
+    "@fontsource/figtree": "^6.0.0",
+    "opentype.js": "^2.0.2",
+    "wawoff2": "^2.0.1"
+  }
+}
